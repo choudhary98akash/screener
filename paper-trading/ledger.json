@@ -20691,6 +20691,12 @@
       "day": "Friday",
       "trades": 11,
       "mode": "evening"
+    },
+    {
+      "date": "2026-11-30",
+      "day": "Monday",
+      "trades": 0,
+      "mode": "evening"
     }
   ]
 }
