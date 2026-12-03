@@ -21330,6 +21330,12 @@
       "day": "Wednesday",
       "trades": 14,
       "mode": "evening"
+    },
+    {
+      "date": "2026-12-03",
+      "day": "Thursday",
+      "trades": 0,
+      "mode": "evening"
     }
   ]
 }
