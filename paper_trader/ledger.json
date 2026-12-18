@@ -23206,6 +23206,29 @@
       "date": "2026-12-17",
       "day": "Thursday",
       "market_tide": "16% up"
+    },
+    {
+      "stock": "ADANIENT",
+      "rsi": 18.7,
+      "gap": 0.5,
+      "abs_gap": 0.5,
+      "vol_ratio": 1.27,
+      "trade": "SHORT",
+      "rsi_regime": "LOW",
+      "entry": 2413.7,
+      "target": 2407.67,
+      "sl": 2425.77,
+      "close": 2385.8,
+      "high": 2453.0,
+      "low": 2385.8,
+      "prev_close": 2401.7,
+      "open": 2413.7,
+      "result": "FILLED",
+      "pnl": 0.25,
+      "direction": "rsi-low gap-up fade",
+      "date": "2026-12-18",
+      "day": "Friday",
+      "market_tide": "74% up"
     }
   ],
   "runs": [
@@ -23948,6 +23971,12 @@
       "date": "2026-12-17",
       "day": "Thursday",
       "trades": 4,
+      "mode": "evening"
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Friday",
+      "trades": 1,
       "mode": "evening"
     }
   ]
